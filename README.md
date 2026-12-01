@@ -6,6 +6,8 @@
 
 One short funny line for make.fun's "One Funny Line" bounty: a joke that sets up an apology and lands on AI billing for emotional labour. The program writes the line to `/output/entry.txt` for the judge.
 
+> I asked AI to write my apology. It apologized first, then billed me for the emotional labour.
+
 ## Run it
 
 ```sh
